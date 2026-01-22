@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="/css/styles.css"> <!-- relative path to styles.css -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+           Contact - Personal Profile Page
+        </title>
+    </head>
+
+    <body>
+        <div class="profile-container">
+        <header>
+        <!-- Header - top section of the page -->
+            <h1>
+                Farruq R S
+            </h1>
+            <p>
+                Welcome to my personal profile page! I am a software developer with a passion for creating innovative solutions.
+            </p>
+
+            <!--Navigation bar - Flex container-->
+            <nav class="navbar">
+                <li><a href="/index.html">Home</a></li> <!-- relative path back to home -->
+                <li><a href="about.html">About Me</a></li> <!-- relative path to about link in pages folder-->
+                <li><a href="pages/contact.html" class="active">Contact</a></li>
+                <li><a href="/index.html#education">Education</a></li> <!-- anchor link to education in index.html-->
+                <li><a href="/index.html#skills">Skills</a></li> <!-- anchor link to skills in index.html-->
+            </nav>
+        </header>
+        
+        <!-- Main content of the page -->
+        <main>
+            <!--Contact content here-->
+            <section>
+                <h2>
+                    Contact
+                </h2>
+                <form action="#" method="post" novalidate> 
+                <!--action="#" means the form doesn't submit anywhere yet-->
+                <!-- novalidate attribute prevents default browser validation -->
+                    <fieldset> <!-- groups related elements in a form -->
+                        <legend>Contact Information</legend> <!-- title for the fieldset -->
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required maxlength="50" placeholder="Your full name"> <!-- maxlength attribute limits input to 50 characters -->
+                        
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="example@example.com"> <!--placeholder shows hint text inside inputs-->
+
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit phone number"> <!--pattern ensures only digits are entered-->
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required maxlength="500" placeholder="Write your message here"></textarea> 
+                    </fieldset>
+                    <button type="submit">Send</button>
+                </form>
+                
+            </section>
+        </main>
+        
+        <!-- Footer - bottom section of the page -->
+        <footer>
+            <p>
+                &copy; 2026 Farruq R S. All rights reserved.
+            </p>
+        </footer>
+        </div>
+    </body>
+</html>
